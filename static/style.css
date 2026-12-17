@@ -109,7 +109,7 @@ footer small { display: block; margin-top: 14px; font-size: .9rem; font-style: i
   nav a { flex: 1; justify-content: center; min-height: 48px; color: var(--accent) }
   nav svg, .email svg { display: none }
   .email-label { display: inline }
-  .intro { grid-template-columns: 100%; gap: 20px; margin: 24px 0 32px }
+  .intro { grid-template-columns: 100%; gap: 28px; margin: 24px 0 32px }
   img { width: clamp(148px, 44vw, 202px); justify-self: center }
   .intro p, .subtitle, .meta, .recognition, .events dd { text-wrap: pretty }
   .intro p { margin-bottom: 1em }
