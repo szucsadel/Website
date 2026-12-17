@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.Title }} | Economics</title>
+  <meta name="description" content="Adél Luca Szűcs is a predoctoral fellow at FAIR, Norwegian School of Economics. Her research focuses on decision theory, limited attention and game theory.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="about">
+  <header>
+    <h1>{{ site.Title }}</h1>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+      <a href="Adel-Luca-Szucs-CV.pdf">CV</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro" aria-label="About">
+      {{ $photo := (resources.Get "portrait.jpg").Resize "720x jpg q86" }}
+      <img src="{{ $photo.RelPermalink | relURL | strings.TrimPrefix "/" }}" width="{{ $photo.Width }}" height="{{ $photo.Height }}" alt="Adél Luca Szűcs">
+      <div>
+        <p>I am a predoctoral fellow at <a href="https://www.nhh.no/en/research-centres/fair/">FAIR</a> at the <a href="https://www.nhh.no/en/">Norwegian School of Economics</a> in Bergen, where I work with Bertil Tungodden and Alexander W. Cappelen at the Choice Lab.</p>
+        <p>My research interests are behavioral economic theory, decision theory and game theory. I am particularly interested in how limited attention shapes what people choose and what we can learn when they choose nothing at all.</p>
+        <p>I hold an MSc in Economics from Tilburg University and a BSc in Applied Economics from Corvinus University of Budapest.</p>
+        <a class="download" href="Adel-Luca-Szucs-CV.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="research">
+      <h2>Working papers</h2>
+      {{ range site.Data.papers.paper }}
+      <article>
+        <h3>{{ .title }}</h3>
+        <p class="meta">{{ .credit }} · {{ .year }}</p>
+        <div class="actions">
+          {{ with .summary }}<details><summary>Summary</summary><p>{{ . }}</p></details>{{ end }}
+          <a href="mailto:{{ site.Params.email }}?subject={{ printf "Draft request - %s" .short }}">Request draft</a>
+        </div>
+      </article>
+      {{ end }}
+    </section>
+  </main>
+  <footer id="contact">
+    <h2>Contact</h2>
+    <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+    <p>FAIR, Norwegian School of Economics<br>Helleveien 30, 5045 Bergen, Norway</p>
+  </footer>
+</body>
+</html>

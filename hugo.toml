@@ -1,0 +1,5 @@
+title = "Adél Luca Szűcs"
+languageCode = "en"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
+[params]
+  email = "adel.szucs@nhh.no"
