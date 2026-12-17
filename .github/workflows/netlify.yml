@@ -1,8 +1,7 @@
-name: Request Netlify build
+name: Manually retry Netlify build
 
+# Netlify's Git integration handles pushes to main.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions: {}
