@@ -93,7 +93,7 @@ details p { margin: 16px 0 0; font: 1.16rem/1.55 "EB Garamond", Georgia, serif; 
 .more { display: inline-block; font-weight: 600; margin-top: 4px }
 footer { margin: 46px auto 40px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); text-align: center }
 footer p { font-size: 1.04rem; margin-bottom: 2px; text-wrap: balance }
-footer small { display: block; font-size: .9rem; font-style: italic }
+footer small { display: block; margin-top: 14px; font-size: .9rem; font-style: italic }
 @media (max-width: 760px) {
   body { font-size: 1.24rem }
   header { flex-direction: column; padding: 22px 0 8px; gap: 6px }
