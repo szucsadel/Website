@@ -34,10 +34,16 @@ h3 { font-size: 1.4rem; line-height: 1.36; max-width: 39em }
 summary { cursor: pointer; width: fit-content }
 details[open] + a { position: absolute; left: 7em }
 details p { margin: 12px 0 0; font: 1.1rem/1.6 Georgia, serif; max-width: 47em }
-footer { margin: 35px 0 60px }
-footer h2 { margin-bottom: 18px }
-footer p { margin-top: 10px; font-size: 1.05rem }
-section, footer { scroll-margin-top: 24px }
+#contact { margin-top: 35px }
+#contact h2 { margin-bottom: 18px }
+#contact p { margin-top: 10px; font-size: 1.05rem }
+section { scroll-margin-top: 24px }
+footer {
+  margin: 40px auto 64px;
+  color: #665c5b;
+  font: italic 12.5px/1.5 Georgia, serif;
+  text-align: center;
+}
 @media (max-width: 740px) {
   body { width: 88%; font-size: 1.08rem }
   header, .intro { flex-direction: column }

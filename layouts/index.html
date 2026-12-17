@@ -29,7 +29,7 @@
       </div>
     </section>
     <section id="research">
-      <h2>Working papers</h2>
+      <h2>Work in progress</h2>
       {{ range site.Data.papers.paper }}
       <article>
         <h3>{{ .title }}</h3>
@@ -41,11 +41,14 @@
       </article>
       {{ end }}
     </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
+      <p>FAIR, Norwegian School of Economics<br>Helleveien 30, 5045 Bergen, Norway</p>
+    </section>
   </main>
-  <footer id="contact">
-    <h2>Contact</h2>
-    <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>
-    <p>FAIR, Norwegian School of Economics<br>Helleveien 30, 5045 Bergen, Norway</p>
+  <footer>
+    Last updated <time datetime="{{ now.Format "2006-01-02" }}">{{ now.Format "January 2, 2006" }}</time>
   </footer>
 </body>
 </html>
