@@ -4,3 +4,8 @@
 
 [build.environment]
   HUGO_VERSION = "0.146.0"
+
+[[headers]]
+  for = "/Adel-Luca-Szucs-CV.pdf"
+  [headers.values]
+    Content-Disposition = "inline"
