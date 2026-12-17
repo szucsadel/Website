@@ -1,6 +1,6 @@
 {{- $photo := (resources.Get "portrait.jpg").Resize "720x jpg q86" -}}
 {{- $title := printf "%s | %s" site.Title (cond .IsHome "Economics" .Title) -}}
-{{- $description := .Description | default "Adél Luca Szűcs is a predoctoral fellow at FAIR, Norwegian School of Economics. She studies behavioral economic theory, limited attention, and game theory." -}}
+{{- $description := .Description | default "Adél Luca Szűcs is a predoctoral fellow at FAIR, Norwegian School of Economics. Her interests include behavioral economic theory, decision theory, game theory, and experimental economics." -}}
 <!doctype html>
 <html lang="en">
 <head>
@@ -30,7 +30,7 @@
       "sameAs": [{{ site.Params.github }}],
       "jobTitle": "Predoctoral Fellow",
       "affiliation": {"@type": "CollegeOrUniversity", "name": "Norwegian School of Economics"},
-      "knowsAbout": ["Behavioral economic theory", "Decision theory", "Game theory"]
+      "knowsAbout": ["Behavioral economic theory", "Decision theory", "Game theory", "Experimental economics"]
     }
   </script>
   {{ end }}

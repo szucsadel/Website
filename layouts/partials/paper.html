@@ -2,6 +2,9 @@
   <h3><a href="/research/#{{ .id }}">{{ .title }}</a></h3>
   <p class="subtitle">{{ .subtitle }}</p>
   <p class="meta">{{ if .coauthor }}with <a href="{{ .profile }}">{{ .coauthor }}</a>{{ else }}{{ .credit }}{{ end }} · {{ .year }}</p>
+  {{ with .recognition }}
+    <ul class="recognition">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>
+  {{ end }}
   <div class="actions">
     <details>
       <summary>Abstract</summary>

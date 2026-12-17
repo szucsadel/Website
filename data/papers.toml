@@ -4,7 +4,8 @@ title = "The Economics of Not Choosing"
 subtitle = "Identifying Attention and Preference in Consumer Decisions"
 short = "The Economics of Not Choosing"
 year = 2026
-credit = "MSc thesis, Tilburg University"
+credit = "MSc thesis, Tilburg University · Supervised by Jan Potters"
+recognition = ["Nominated for the KHMW Jan Brouwer Thesis Prize (decision pending)"]
 abstract = "Consumers often choose from what they notice rather than from the whole menu. Standard independent-attention models can therefore confuse attention dependence with preference. This thesis shows that the outside option separates the two. If choosing nothing means that no available alternative was noticed, then default probabilities reveal the joint distribution of attention sets, including which products are noticed together. Interior choices then identify the remaining preference component as a sharp residual: some rankings are pinned down, while comparisons between never co-attended alternatives remain irrelevant. Manzini–Mariotti is the independent-attention special case, so independence is directly testable. The recovered dependence structure also determines welfare relative to that benchmark by measuring blackouts among high-ranked alternatives. Because an independence assumption misattributes this dependence to preference, ignoring it biases the demand counterfactuals (price changes, assortment changes, product withdrawal) that such analyses are meant to inform."
 
 [[paper]]
@@ -13,6 +14,7 @@ title = "Contribution Retention and Sharing Rules in Cooperative Games"
 subtitle = "Axiomatic Characterization and Experiment"
 short = "Contribution Retention"
 year = 2025
+recognition = ["Best Paper Award, Scientific Students’ Associations Conference, Corvinus University (2025)", "Supported by the Hungarian Government’s University Research Fellowship (EKÖP, 2024–2025)"]
 coauthor = "Mánuel Mágó"
 profile = "https://www.uni-corvinus.hu/contact/mago-manuel-laszlo/?lang=en"
 abstract = "This paper studies contribution retention in cooperative transferable utility games. We define contribution retention as the fraction of a change in the worth of a coalition that is retained by its members when all other coalition worths remain unchanged. We characterize solution concepts satisfying linearity, symmetry, efficiency, and a specified level of contribution retention. This gives a family of solution concepts ranging from equal division under zero retention to the participation surplus value under complete retention. We investigate the empirical relevance of contribution retention using our own experiments and data from independent experimental studies. The results suggest that contribution retention is a measurable feature of allocation decisions and that individuals exhibit heterogeneous but systematic preferences over retention. We discuss the relation between the resulting family of solution concepts and the Shapley and Banzhaf values, whose retention varies with coalition size."
@@ -23,6 +25,7 @@ title = "Mind Games"
 subtitle = "Studying Cognitive Biases and Proficiency with Chess Positions and Game Theory"
 short = "Mind Games"
 year = 2024
+recognition = ["Second place, National Scientific Students’ Associations Conference, Miskolc (2025)"]
 coauthor = "Mánuel Mágó"
 profile = "https://www.uni-corvinus.hu/contact/mago-manuel-laszlo/?lang=en"
 abstract = "Chess requires both a higher level of strategic thinking and a good sense of combining potential moves and seeing their outcomes. Naturally, one might wonder if better chess skills could be used outside the chessboards when individuals are making game theoretic or economic decisions. The aim of this paper is to experimentally test if and how chess skills are affecting the strategies people choose in a centipede game. The rationale behind this is that the centipede game was designed to seem paradoxical since its unique subgame perfect Nash equilibrium feels counter intuitive. Our subject pool consisted of mainly university and high school students, and some professional chess players. They filled out an online form, where they solved 5-7 selected chess positions to elicit their chess skills, and they were also given some tasks to see their choices in standard economic and game theoretic settings. The form and presentation of the game is similar to the literature, however we added two new concepts. First, we elicited the full strategy of the subjects, thus our observations are not plays, rather complete strategies. And second, we also elicited the strategies of the subjects when they play against a fictitious opponent randomizing their choices with a given and known probability. Based on our three measures of chess skills, we found that subjects with better chess skills have a significantly larger probability to quit the game as their first decision, although when their strategies are used to generate fictive plays, the distribution of the endpoints of these plays are not necessarily different for better chess players. When playing against the randomizer opponent, subjects with better chess skills tend to play the optimal strategy more often."
