@@ -1,0 +1,12 @@
+<article id="{{ .id }}">
+  <h3><a href="/research/#{{ .id }}">{{ .title }}</a></h3>
+  <p class="subtitle">{{ .subtitle }}</p>
+  <p class="meta">{{ if .coauthor }}with <a href="{{ .profile }}">{{ .coauthor }}</a>{{ else }}{{ .credit }}{{ end }} · {{ .year }}</p>
+  <div class="actions">
+    <details>
+      <summary>Abstract</summary>
+      <p>{{ .abstract }}</p>
+    </details>
+    <a href="mailto:{{ site.Params.email }}?subject={{ printf "Draft request - %s" .short }}" aria-label="Request draft of {{ .short }}">Request draft</a>
+  </div>
+</article>

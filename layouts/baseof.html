@@ -1,0 +1,53 @@
+{{- $photo := (resources.Get "portrait.jpg").Resize "720x jpg q86" -}}
+{{- $title := printf "%s | %s" site.Title (cond .IsHome "Economics" .Title) -}}
+{{- $description := .Description | default "Adél Luca Szűcs is a predoctoral fellow at FAIR, Norwegian School of Economics. She studies behavioral economic theory, limited attention, and game theory." -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $description }}">
+  <meta name="author" content="{{ site.Title }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:description" content="{{ $description }}">
+  <meta property="og:image" content="{{ $photo.Permalink }}">
+  <meta property="og:image:alt" content="Portrait of {{ site.Title }}">
+  <meta name="twitter:card" content="summary">
+  {{ if .IsHome }}
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.Title }},
+      "url": {{ .Permalink }},
+      "image": {{ $photo.Permalink }},
+      "sameAs": [{{ site.Params.github }}],
+      "jobTitle": "Predoctoral Fellow",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "Norwegian School of Economics"},
+      "knowsAbout": ["Behavioral economic theory", "Decision theory", "Game theory"]
+    }
+  </script>
+  {{ end }}
+</head>
+<body>
+  <header>
+    <a class="name" href="/" {{ if .IsHome }}aria-current="page"{{ end }}>{{ site.Title }}</a>
+    <nav aria-label="Main">
+      <a href="/research/" {{ if not .IsHome }}aria-current="page"{{ end }}>Research</a>
+      <a href="/Adel-Luca-Szucs-CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV <span aria-hidden="true">↗</span></a>
+      <a href="mailto:{{ site.Params.email }}" aria-label="Email Adél" title="{{ site.Params.email }}">{{ partial "mail.html" . }}</a>
+    </nav>
+  </header>
+  <main>{{ block "main" . }}{{ end }}</main>
+  <footer>
+    <p>{{ site.Title }} · Norwegian School of Economics · Bergen, Norway</p>
+    <small>Last updated <time datetime="{{ now.Format "2006-01-02" }}">{{ now.Format "January 2, 2006" }}</time></small>
+  </footer>
+</body>
+</html>

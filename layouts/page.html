@@ -1,0 +1,7 @@
+{{ define "main" }}
+  <section class="research">
+    <h1>Research</h1>
+    <h2>Work in progress</h2>
+    {{ range site.Data.papers.paper }}{{ partial "paper.html" . }}{{ end }}
+  </section>
+{{ end }}

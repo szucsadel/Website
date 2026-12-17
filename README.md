@@ -1,7 +1,7 @@
-# Academic website
+# Adél Luca Szűcs
 
-Extract the source archive into its own folder. Put the contents at the root of a new GitHub repository owned by Adel. Connect that repository to her Netlify account. The included netlify.toml builds with Hugo 0.146.0 and publishes public/.
+The site at [szucsadel.com](https://szucsadel.com/) uses Hugo 0.146.0. Run `hugo server` to preview it locally and `hugo --minify` to build the public folder. Serve the built folder at the root of a web server.
 
-Review the biography, summaries and public CV before publishing. To use the custom domain, add it to the Netlify project and follow the DNS instructions for that domain at the registrar. Check both the bare domain and www over HTTPS.
+Edit the biography in `layouts/index.html` and the research list in `data/papers.toml`. The homepage features the first two projects. Keep existing paper IDs stable so shared links continue to work. Replace the PDF in `static` with a public copy using the same filename.
 
-For local changes run hugo server. Edit layouts/index.html for the biography, data/papers.toml for papers and static/style.css for styling. Replace the PDF in static with a public copy using the same filename. Run hugo --minify for a production build.
+Netlify builds main automatically. The manual GitHub workflow requests a retry. The footer displays the build date. EB Garamond is bundled under the SIL Open Font License in `static/fonts`.
