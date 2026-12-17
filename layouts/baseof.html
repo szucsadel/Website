@@ -40,8 +40,8 @@
     <a class="name" href="/" {{ if .IsHome }}aria-current="page"{{ end }}>{{ site.Title }}</a>
     <nav aria-label="Main">
       <a href="/research/" {{ if not .IsHome }}aria-current="page"{{ end }}>Research</a>
-      <a href="/Adel-Luca-Szucs-CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV <span aria-hidden="true">↗</span></a>
-      <a href="mailto:{{ site.Params.email }}" aria-label="Email Adél" title="{{ site.Params.email }}">{{ partial "mail.html" . }}</a>
+      <a href="/Adel-Luca-Szucs-CV.pdf" target="_blank" rel="noopener" aria-label="CV (PDF, opens in a new tab)">CV</a>
+      <a href="mailto:{{ site.Params.email }}" aria-label="Email Adél" title="{{ site.Params.email }}">{{ partial "mail.html" . }}<span class="email-label">Email</span></a>
     </nav>
   </header>
   <main>{{ block "main" . }}{{ end }}</main>

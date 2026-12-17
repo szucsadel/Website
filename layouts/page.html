@@ -9,6 +9,17 @@
       <dt>2025</dt><dd>EKÖP Conference, Budapest</dd>
       <dt>2025</dt><dd>Rajk College for Advanced Studies Young Researchers’ Conference, Budapest</dd>
     </dl>
-    <a class="more" href="https://github.com/Adelluca11/econ-code-sample">Code sample on GitHub <span aria-hidden="true">↗</span></a>
+    <a class="more" href="https://github.com/Adelluca11/econ-code-sample">View code sample on GitHub</a>
   </section>
+  <script>
+    function showLinkedPaper() {
+      const paper = document.querySelector('article:target');
+      if (paper) {
+        paper.querySelector('details').open = true;
+        paper.scrollIntoView();
+      }
+    }
+    window.addEventListener('hashchange', showLinkedPaper);
+    window.addEventListener('load', showLinkedPaper);
+  </script>
 {{ end }}

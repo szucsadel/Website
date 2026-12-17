@@ -9,14 +9,14 @@
       <p>I earned an MSc in Economics from <a href="https://www.tilburguniversity.edu/">Tilburg University</a> and a BSc in Applied Economics from <a href="https://www.uni-corvinus.hu/?lang=en">Corvinus University of Budapest</a>, both with distinction.</p>
       <p id="contact">For questions about my research or a copy of a paper, email me at <a class="email" href="mailto:{{ site.Params.email }}">{{ partial "mail.html" . }} {{ site.Params.email }}</a>.</p>
       <div class="profiles">
-        <a href="/Adel-Luca-Szucs-CV.pdf" target="_blank" rel="noopener">View CV <span aria-hidden="true">↗</span></a>
-        <a href="{{ site.Params.github }}" rel="me">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="/Adel-Luca-Szucs-CV.pdf" target="_blank" rel="noopener">View CV (PDF)</a>
+        <a href="{{ site.Params.github }}" rel="me">GitHub profile</a>
       </div>
     </div>
   </section>
   <section id="research">
     <h2>Work in progress</h2>
     {{ range first 2 site.Data.papers.paper }}{{ partial "paper.html" . }}{{ end }}
-    <a class="more" href="/research/">All research <span aria-hidden="true">→</span></a>
+    <a class="more" href="/research/">View all research</a>
   </section>
 {{ end }}
