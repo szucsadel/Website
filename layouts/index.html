@@ -35,7 +35,7 @@
         <h3>{{ .title }}</h3>
         <p class="meta">{{ .credit }} · {{ .year }}</p>
         <div class="actions">
-          {{ with .summary }}<details><summary>Summary</summary><p>{{ . }}</p></details>{{ end }}
+          {{ with .abstract }}<details><summary>Abstract</summary><p>{{ . }}</p></details>{{ end }}
           <a href="mailto:{{ site.Params.email }}?subject={{ printf "Draft request - %s" .short }}">Request draft</a>
         </div>
       </article>
